@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <title>Canvasでアニメーションを描く</title>
+</head>
+<body>
+
+  <h2>Canvasでアニメーションを描く</h2>
+
+  <canvas id="sample" width="600" height="500">
+    図形を表示するには、canvasタグをサポートしたブラウザが必要です。
+  </canvas>
+
+  <script>
+    const canvas = document.getElementById("sample");
+    const ctx = canvas.getContext("2d");
+
+    const centerX = 300;
+    const centerY = 250;
+    const radius = 120;
+
+    let angle = 0;
+
+    function animate() {
+      ctx.clearRect(0, 0, 600, 500);
+
+      // 円運動の軌道
+      ctx.beginPath();
+      ctx.arc(centerX, centerY, radius, 0, Math.PI * 2);
+      ctx.strokeStyle = "lightgray";
+      ctx.lineWidth = 2;
+      ctx.stroke();
+
+      // キャラクターの位置
+      const x = centerX + Math.cos(angle) * radius;
+      const y = centerY + Math.sin(angle) * radius;
+
+      // キャラクターの体
+      ctx.beginPath();
+      ctx.arc(x, y, 20, 0, Math.PI * 2);
+      ctx.fillStyle = "white";
+      ctx.fill();
+      ctx.strokeStyle = "black";
+      ctx.lineWidth = 2;
+      ctx.stroke();
+
+      // 左目
+      ctx.beginPath();
+      ctx.arc(x - 7, y - 4, 2, 0, Math.PI * 2);
+      ctx.fillStyle = "black";
+      ctx.fill();
+
+      // 右目
+      ctx.beginPath();
+      ctx.arc(x + 7, y - 4, 2, 0, Math.PI * 2);
+      ctx.fill();
+
+      // 口
+      ctx.beginPath();
+      ctx.arc(x, y + 2, 5, 0, Math.PI);
+      ctx.stroke();
+
+      // 左足
+      ctx.beginPath();
+      ctx.ellipse(x - 12, y + 17, 9, 5, -0.3, 0, Math.PI * 2);
+      ctx.fillStyle = "white";
+      ctx.fill();
+      ctx.stroke();
+
+      // 右足
+      ctx.beginPath();
+      ctx.ellipse(x + 12, y + 17, 9, 5, 0.3, 0, Math.PI * 2);
+      ctx.fill();
+      ctx.stroke();
+
+      // 角度を変えて円運動させる
+      angle += 0.02;
+
+      requestAnimationFrame(animate);
+    }
+
+    animate();
+  </script>
+
+</body>
+</html>

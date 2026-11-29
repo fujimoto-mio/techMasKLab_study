@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>カウントダウンタイマー</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <div class="timer-container">
+        <h1>カウントダウンタイマー</h1>
+
+        <div class="time-input">
+            <label>
+                時
+                <input type="number" id="hours" min="0" value="0">
+            </label>
+
+            <label>
+                分
+                <input type="number" id="minutes" min="0" max="59" value="0">
+            </label>
+
+            <label>
+                秒
+                <input type="number" id="seconds" min="0" max="59" value="0">
+            </label>
+        </div>
+
+        <div id="timer">00:00:00</div>
+
+        <div class="buttons">
+            <button id="startBtn">スタート</button>
+            <button id="stopBtn">ストップ</button>
+            <button id="resetBtn">リセット</button>
+        </div>
+
+        <p id="message"></p>
+    </div>
+
+    <script src="js/time.js"></script>
+</body>
+</html>

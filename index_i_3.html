@@ -1,0 +1,37 @@
+
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <title>JavaScript比較演算</title>
+</head>
+<body>
+  <p>JavaScript比較演算</p>
+  <p>実行結果をコンソールで確認します。</p>
+
+  <script>
+    // 使用変数
+    var man = '男性';
+    var woman = '女性';
+    var m_age = 25;
+    var w_age = 22;
+    var m_name = '田中';
+    var w_name = '鈴木';
+
+    // ① 性別による条件分岐
+    if (man === '男性') {
+      console.log(m_name + 'は' + m_age + 'の' + man + 'です。');
+    } else {
+      console.log(w_name + 'は' + w_age + 'の' + woman + 'です。');
+    }
+
+    // ② 年齢による条件分岐
+    if (m_age > w_age) {
+      console.log(m_name + 'は' + w_name + 'より年上です。');
+    } else {
+      console.log(m_name + 'は' + w_name + 'より年下です。');
+    }
+  </script>
+</body>
+</html>
+

@@ -1,0 +1,30 @@
+
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <title>JavaScript デジタル時計</title>
+</head>
+<body>
+    <h1>JavaScript デジタル時計</h1>
+    <p>実行結果をコンソールで確認します。</p>
+
+    <script>
+        function showClock() {
+            const now = new Date();
+
+            const hours = String(now.getHours()).padStart(2, '0');
+            const minutes = String(now.getMinutes()).padStart(2, '0');
+            const seconds = String(now.getSeconds()).padStart(2, '0');
+
+            const time = hours + ':' + minutes + ':' + seconds;
+
+            console.log(time);
+        }
+
+        showClock();
+        setInterval(showClock, 1000);
+    </script>
+</body>
+</html>
+
