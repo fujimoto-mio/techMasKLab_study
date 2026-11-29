@@ -1,0 +1,40 @@
+
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <title>JavaScript配列の変更</title>
+</head>
+<body>
+    <h2>JavaScript配列の変更</h2>
+    <p>実行結果をコンソールで確認します。</p>
+
+    <script>
+        const names = ["山田さん", "佐藤さん", "内田さん"];
+
+        console.log("最初に配列の値を表示します。");
+
+        for (let i = 0; i < names.length; i++) {
+            console.log(names[i]);
+        }
+
+        while (names.length > 0) {
+            console.log("配列の値を1つ消します。");
+
+            const removedName = names.shift();
+            console.log(removedName + "を消しました。");
+
+            if (names.length > 0) {
+                console.log("残りを表示します。");
+
+                for (let i = 0; i < names.length; i++) {
+                    console.log(names[i]);
+                }
+            } else {
+                console.log("データがなくなりました。");
+            }
+        }
+    </script>
+</body>
+</html>
+

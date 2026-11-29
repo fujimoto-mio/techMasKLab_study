@@ -1,0 +1,31 @@
+
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <title>JavaScript クラスとメソッド</title>
+</head>
+<body>
+    <h1>JavaScript クラスとメソッド</h1>
+    <p>実行結果をコンソールで確認します。</p>
+
+    <script>
+        // 課題1：コンストラクタでnameを設定
+        function Who(name) {
+            this.name = name;
+        }
+
+        // 課題2：prototypeにメソッドを定義
+        Who.prototype.getName = function() {
+            return this.name;
+        };
+
+        // インスタンスを作成
+        const who = new Who("tanaka");
+
+        // 実行結果を表示
+        console.log(who.getName());
+    </script>
+</body>
+</html>
+

@@ -1,0 +1,93 @@
+/* ページ全体 */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f5f5f5;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+}
+
+/* タイマー全体 */
+.timer-container {
+    background-color: white;
+    padding: 40px;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    width: 400px;
+    max-width: 85%;
+}
+
+/* タイトル */
+h1 {
+    font-size: 26px;
+    margin-bottom: 30px;
+}
+
+/* 時間入力欄 */
+.time-input {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-bottom: 25px;
+}
+
+.time-input label {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.time-input input {
+    width: 70px;
+    padding: 10px;
+    font-size: 18px;
+    text-align: center;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+/* カウントダウン表示 */
+#timer {
+    font-size: 48px;
+    font-weight: bold;
+    margin: 25px 0;
+}
+
+/* ボタン */
+.buttons {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+
+button {
+    padding: 12px 18px;
+    font-size: 16px;
+    border: none;
+    border-radius: 5px;
+    background-color: #4CAF50;
+    color: white;
+    cursor: pointer;
+}
+
+button:hover {
+    opacity: 0.8;
+}
+
+#stopBtn {
+    background-color: #ff9800;
+}
+
+#resetBtn {
+    background-color: #f44336;
+}
+
+/* メッセージ */
+#message {
+    color: red;
+    font-size: 18px;
+    margin-top: 20px;
+}
